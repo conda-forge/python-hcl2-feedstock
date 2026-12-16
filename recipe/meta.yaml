@@ -1,5 +1,5 @@
 {% set name = "python-hcl2" %}
-{% set version = "8.2.0" %}
+{% set version = "8.3.0" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/python_hcl2-{{ version }}.tar.gz
-  sha256: 88b615c2cea920090e4a8d869d8aa7ccb3658a9bd48e75a4b76fa6685e2ce657
+  sha256: 486447baa7ac0a4c81b12f101e6770051fe787d06e139b54f0687de3d7fb422b
 
 build:
   number: 0
